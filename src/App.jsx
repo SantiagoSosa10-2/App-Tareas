@@ -1,13 +1,15 @@
 import NuevaTarea from "./components/nuevaTarea"
 import Tarea from "./components/Tarea"
+import Header from "./Header"
+import TaskForm from "./TaskForm"
 function App (){
   return (
     <>
-    <NuevaTarea/>
-    <Tarea tarea={"Tarea 1"} 
-    editarTarea={()=>{}}
-    eliminarTarea={()=>{}}
-    />
+    <Header/>
+
+
+    <TaskForm></TaskForm>
+    
     </>
   )
 }
