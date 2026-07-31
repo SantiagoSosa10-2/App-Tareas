@@ -44,3 +44,21 @@ function TaskAction({ tasks, setTasks }) {
 }
 
 export default TaskAction;
+
+import React from "react";
+
+const TaskAction = ({ completed, onToggle, onDelete }) => {
+  return (
+    <div className="task-actions">
+      <button className="btn-complete" onClick={onToggle}>
+        {completed ? "Desmarcar" : "Completar"}
+      </button>
+
+      <button className="btn-delete" onClick={onDelete}>
+        Eliminar
+      </button>
+    </div>
+  );
+};
+
+export default TaskAction;

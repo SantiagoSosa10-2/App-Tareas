@@ -42,3 +42,31 @@ function TaskItem({ task, tasks, setTasks }) {
 }
 
 export default TaskItem;
+
+import React from "react";
+import "./TaskItem.css";
+import TaskAction from "./TaskAction";
+
+const TaskItem = ({ task, onToggleComplete, onDelete }) => {
+  return (
+    <div className={`task-item ${task.completed ? "completed" : "pending"}`}>
+      <div className="task-content">
+        <h3>{task.title}</h3>
+        <p>
+          Estado:{" "}
+          <strong>
+            {task.completed ? "Completada" : "Pendiente"}
+          </strong>
+        </p>
+      </div>
+
+      <TaskAction
+        completed={task.completed}
+        onToggle={() => onToggleComplete(task.id)}
+        onDelete={() => onDelete(task.id)}
+      />
+    </div>
+  );
+};
+
+export default TaskItem;
