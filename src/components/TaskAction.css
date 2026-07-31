@@ -1,0 +1,28 @@
+.task-action {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.task-action input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.task-action button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0d6efd;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.task-action button:hover {
+  background-color: #0b5ed7;
+}
