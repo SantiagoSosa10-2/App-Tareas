@@ -1,0 +1,14 @@
+.task-list-container {
+  width: 500px;
+  margin: 20px auto;
+}
+
+.task-list {
+  padding: 0;
+}
+
+.empty-message {
+  text-align: center;
+  color: gray;
+  font-style: italic;
+}
